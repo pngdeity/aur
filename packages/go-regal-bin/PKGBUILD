@@ -1,12 +1,13 @@
 # Maintainer: Nathan Somers <pngdeity@tutanota.com>
 # Contributor: NikoMitK
+_deploy_aur=false
 _upstream_aur_pkg="go-regal-bin"
 _demote_upstream_maintainer=true
 _githubname="StyraInc/regal"
 
 pkgname=go-regal-bin
 changelog=go-regal-bin.changelog
-pkgver=0.43.0
+pkgver=0.45.0
 pkgrel=1
 pkgdesc="A linter and language server for Rego"
 arch=('x86_64' 'aarch64')
@@ -19,8 +20,8 @@ source=("regal-license::https://raw.githubusercontent.com/StyraInc/regal/refs/he
 source_x86_64=("regal_Linux_x86_64::https://github.com/StyraInc/regal/releases/download/v${pkgver}/regal_Linux_x86_64")
 source_aarch64=("regal_Linux_arm64::https://github.com/StyraInc/regal/releases/download/v${pkgver}/regal_Linux_arm64")
 sha512sums=('dc6b68d13b8cf959644b935f1192b02c71aa7a5cf653bd43b4480fa89eec8d4d3f16a2278ec8c3b40ab1fdb233b3173a78fd83590d6f739e0c9e8ff56c282557')
-sha512sums_x86_64=('f930136bb3f8b86c54328b1491356d16b003f1170e5d17fa9e18effc945ac6b6cc52d66ad6afc5638afcef144303f5194346aedf6ce8976992e586f41812341f')
-sha512sums_aarch64=('5eeed01afe01534e6ec5f1b1634f8dd82914326c31e6ebbebd121cb45ee06d2e761238b7b04dc5e745194147fb1d757c969b3fa1cba3452287fb111ee227914b')
+sha512sums_x86_64=('adb2c67d1ce518fe50ad6c55e5c88f200e93d0125cdd4e6224aecf2ff227b346bcf5b6ca502e7fb24a930953e337db96782a1cde89b9075977ce54c5a3b1b5e8')
+sha512sums_aarch64=('03cf446576303abf7244ee3dd686fce8997c285def8de6c59c7587729ee3b05797d1a33481d2552762f54bdefeb00ea535bedf346b0d9a1c665d838b14eac8a7')
 
 package() {
 	install -Dm644 "${srcdir}/regal-license" "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE"
