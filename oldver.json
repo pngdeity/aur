@@ -2,9 +2,9 @@
   "version": 2,
   "data": {
     "clash-geoip": {
-      "version": "202610160207",
-      "gitref": "refs/tags/202610160207",
-      "revision": "dcfc269a27da86bb335031e68e2cff63cd1b6057"
+      "version": "202612170015",
+      "gitref": "refs/tags/202612170015",
+      "revision": "e1c7dda900c2b269dfc40cf5f37ab83ee59614b8"
     },
     "go-regal-bin": {
       "version": "0.43.0",
